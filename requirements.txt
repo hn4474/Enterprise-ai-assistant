@@ -1,0 +1,13 @@
+# UI Framework
+streamlit
+
+# LLM Frameworks
+langchain-openai
+langchain-core
+
+# Configuration and Data Validation
+pydantic
+pydantic-settings
+
+# Database ORM
+SQLAlchemy
