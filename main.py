@@ -39,7 +39,7 @@ if user_prompt:
 
     with st.chat_message("user", avatar="human"):
         st.markdown(
-            f"<span style='color: #E2E8F0; font-weight: 400;'>{escape_for_display(clean_input)}</span>",
+            f"<div style='color:#F4F5F7; font-weight:400; line-height:1.65;'>{escape_for_display(clean_input)}</div>",
             unsafe_allow_html=True,
         )
 
@@ -51,7 +51,7 @@ if user_prompt:
         for chunk in stream_response(history, clean_input):
             accumulated += chunk
             placeholder.markdown(
-                f"<span style='color: #F8FAFC; font-weight: 400;'>{escape_for_display(accumulated)}</span>",
+                f"<div style='color:#F4F5F7; font-weight:400; line-height:1.65;'>{escape_for_display(accumulated)}</div>",
                 unsafe_allow_html=True,
             )
 

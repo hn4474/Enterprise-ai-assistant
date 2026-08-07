@@ -21,12 +21,12 @@ def render_history(messages: List[Message]):
         if msg.role == "human":
             with st.chat_message("user", avatar="human"):
                 st.markdown(
-                    f"<span style='color: #E2E8F0; font-weight: 400;'>{escape_for_display(msg.content)}</span>",
+                    f"<div style='color:#F4F5F7; font-weight:400; line-height:1.65;'>{escape_for_display(msg.content)}</div>",
                     unsafe_allow_html=True,
                 )
         elif msg.role == "ai":
             with st.chat_message("assistant", avatar="assistant"):
                 st.markdown(
-                    f"<span style='color: #F8FAFC; font-weight: 400;'>{escape_for_display(msg.content)}</span>",
+                    f"<div style='color:#F4F5F7; font-weight:400; line-height:1.65;'>{escape_for_display(msg.content)}</div>",
                     unsafe_allow_html=True,
                 )
